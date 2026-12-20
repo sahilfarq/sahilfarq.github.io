@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>S.CV</title>
+<meta name="description" content="Sahil Farooqui, computer science student.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1b44f7;--fg:#fff;--dim:rgba(255,255,255,.7);
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#1538d4;--fg:#f4f6ff;--dim:rgba(244,246,255,.7)}
+}
+:root[data-theme="dark"]{--bg:#1538d4;--fg:#f4f6ff;--dim:rgba(244,246,255,.7)}
+:root[data-theme="light"]{--bg:#fff;--fg:#1b44f7;--dim:rgba(27,68,247,.7)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--bg);color:var(--fg);
+  font-family:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  font-size:clamp(14px,1.55vw,22px);line-height:1.5;
+  padding:clamp(20px,3vw,60px);
+  min-height:100vh;
+  text-transform:uppercase;
+}
+a,button,summary{color:inherit;font:inherit;text-transform:inherit}
+a{text-decoration:none}
+button{background:none;border:0;padding:0;cursor:pointer;text-align:left}
+a:hover,button:hover,summary:hover{opacity:.75}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+p,details{margin:0}
+.g{margin:0 0 2em}
+.top{display:flex;justify-content:space-between;gap:2ch}
+summary{list-style:none;cursor:pointer;white-space:pre-wrap}
+summary::-webkit-details-marker{display:none}
+summary::after{content:" [+]";opacity:0}
+details[open]>summary::after{content:" [\2212]"}
+summary:hover::after,summary:focus-visible::after{opacity:1}
+.m{opacity:0}
+a:hover .m,button:hover .m,a:focus-visible .m,button:focus-visible .m{opacity:1}
+@media (hover:none){summary::after,.m{opacity:1}}
+.d{text-transform:none;color:var(--dim);max-width:72ch;padding:.5em 0 1em 0}
+.d p+p{margin-top:.75em}
+.d b{font-weight:400;color:var(--fg);text-transform:uppercase}
+@media (max-width:520px){summary{white-space:normal}}
+
+/* glitch on theme switch */
+body.glitch main{animation:gl .3s steps(1,end) both}
+body.glitch::after{
+  content:"";position:fixed;inset:0;z-index:5;pointer-events:none;
+  background:repeating-linear-gradient(0deg,rgba(0,0,0,.25) 0 2px,transparent 2px 4px);
+}
+@keyframes gl{
+  0%{transform:translate(0);text-shadow:2px 0 rgba(255,0,60,.9),-2px 0 rgba(0,220,255,.9)}
+  20%{transform:translate(-8px,0) skewX(-4deg);text-shadow:6px 0 rgba(255,0,60,.9),-6px 0 rgba(0,220,255,.9);clip-path:inset(0 0 60% 0)}
+  40%{transform:translate(8px,0);text-shadow:-5px 0 rgba(255,0,60,.9),5px 0 rgba(0,220,255,.9);clip-path:inset(35% 0 20% 0)}
+  60%{transform:translate(-4px,0) skewX(3deg);text-shadow:4px 0 rgba(255,0,60,.9),-4px 0 rgba(0,220,255,.9);clip-path:inset(0)}
+  80%{transform:translate(3px,0);text-shadow:-2px 0 rgba(255,0,60,.9),2px 0 rgba(0,220,255,.9)}
+  100%{transform:none;text-shadow:none;clip-path:inset(0)}
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="g top">
+    <p>S.CV</p>
+    <p id="clock">Ottawa</p>
+  </div>
+
+  <div class="g">
+    <p>Sahil Farooqui</p>
+    <p>Computer science student</p>
+  </div>
+
+  <div class="g">
+    <details>
+      <summary>Carleton   2022 → 2026</summary>
+      <div class="d">
+        <p><b>B.C.S. Honours, Mathematics minor</b><br>AI and machine learning stream. Ottawa, ON.</p>
+        <p>Dean’s Honour List. Award in Academic Excellence for International Students.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Cellular X 2025 → 2025</summary>
+      <div class="d">
+        <p><b>Sales and operations associate, May – Oct. 2025</b><br>Ottawa, ON.</p>
+        <p>Advised customers on phones, plans and accessories, matching products to needs and budgets. Handled billing, payments and customer calls. Tracked inventory and prepared purchase orders to keep popular products available.</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="g">
+    <details>
+      <summary>Skills</summary>
+      <div class="d">
+        <p><b>Languages</b><br>Java, Python, C/C++, SQL (Postgres), JavaScript, HTML/CSS, Qt</p>
+        <p><b>Frameworks</b><br>React, Node.js, Flask, FastAPI</p>
+        <p><b>ML / libraries</b><br>PyTorch, scikit-learn, pandas, NumPy, Matplotlib</p>
+        <p><b>Cloud / DevOps</b><br>AWS (EC2, VPC), Google Cloud Platform, Docker, Linux, Git</p>
+        <p><b>Tools</b><br>Locust, Gradio, VS Code, PyCharm, IntelliJ, Visual Studio</p>
+        <p><b>Concepts</b><br>Neural networks (CNNs), NLP, data augmentation, PKI/TLS, REST APIs, load testing</p>
+      </div>
+    </details>
+    <details>
+      <summary>Email</summary>
+      <div class="d">
+        <p><a href="mailto:sahilfarq@gmail.com" style="text-transform:none;color:var(--fg)">sahilfarq@gmail.com</a></p>
+      </div>
+    </details>
+  </div>
+
+  <div class="g">
+    <p><a href="https://github.com/sahilfarq" target="_blank" rel="noopener">GitHub <span class="m">[↗]</span></a></p>
+    <p><a href="https://linkedin.com/in/sahil-farq" target="_blank" rel="noopener">LinkedIn <span class="m">[↗]</span></a></p>
+  </div>
+
+  <div class="g">
+    <p><button id="theme" type="button">Theme <span class="m">[⬏]</span></button></p>
+  </div>
+</main>
+<script>
+(function(){
+  var root=document.documentElement,body=document.body;
+
+  /* Ottawa clock */
+  var clock=document.getElementById("clock");
+  var fmt=new Intl.DateTimeFormat("en-GB",{timeZone:"America/Toronto",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false});
+  function tick(){clock.textContent="Ottawa "+fmt.format(new Date())}
+  tick();setInterval(tick,1000);
+
+  /* theme switch with glitch */
+  var busy=false;
+  function flip(){
+    var cur=root.getAttribute("data-theme");
+    var dark=cur?cur==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.setAttribute("data-theme",dark?"light":"dark");
+  }
+  document.getElementById("theme").addEventListener("click",function(){
+    if(busy)return;
+    if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){flip();return}
+    busy=true;body.classList.add("glitch");
+    setTimeout(flip,140);
+    setTimeout(function(){body.classList.remove("glitch");busy=false},300);
+  });
+})();
+</script>
+</body>
+</html>
